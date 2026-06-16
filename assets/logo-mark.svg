@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 72" role="img" aria-labelledby="title desc">
+  <title id="title">차맑음 로고 마크</title>
+  <desc id="desc">차량 위에 반짝임이 있는 차맑음 대표 로고 마크</desc>
+  <path d="M54 12l4.2 8.2 8.8 3.8-8.8 3.8L54 36l-4.2-8.2L41 24l8.8-3.8L54 12z" fill="#16c392"/>
+  <path d="M19 43h7.2l4.9-11.3c1-2.4 3.3-3.9 5.9-3.9h18c2.4 0 4.6 1.4 5.7 3.5L67 43h5.3c2.6 0 4.7 2.1 4.7 4.7v9H66.6a8.1 8.1 0 0 0-16.1 0H32.9a8.1 8.1 0 0 0-16.1 0H10v-6.6c0-3.9 3.1-7.1 7-7.1h2z" fill="#ffffff"/>
+  <path d="M34.4 33.7c.5-1.2 1.6-1.9 2.9-1.9h16.5c1.2 0 2.4.7 2.9 1.8l4.6 9.4H30.4l4-9.3z" fill="#8fd9f6"/>
+  <path d="M11 50.2h66" fill="none" stroke="#092542" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="24.8" cy="56.8" r="5.3" fill="#092542"/>
+  <circle cx="58.6" cy="56.8" r="5.3" fill="#092542"/>
+  <path d="M13.8 42.8h11.4" fill="none" stroke="#092542" stroke-width="3.6" stroke-linecap="round"/>
+</svg>
