@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Premium clean sedan with water reflections</title>
+  <desc id="desc">A polished silver sedan in a cool navy studio with water mist and reflective floor.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#071a31"/>
+      <stop offset="0.45" stop-color="#0d2d52"/>
+      <stop offset="1" stop-color="#d7e4f1"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#eff6fb" stop-opacity=".26"/>
+      <stop offset=".42" stop-color="#9fb7ca" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#051224"/>
+    </linearGradient>
+    <linearGradient id="carBody" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#d7e0e7"/>
+      <stop offset=".2" stop-color="#ffffff"/>
+      <stop offset=".47" stop-color="#aebdca"/>
+      <stop offset=".67" stop-color="#f8fbfd"/>
+      <stop offset="1" stop-color="#8ea1b1"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d9f4ff" stop-opacity=".82"/>
+      <stop offset=".48" stop-color="#4981a8" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#102b47" stop-opacity=".96"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".48" cy=".48" r=".58">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".78"/>
+      <stop offset=".44" stop-color="#94d8ff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#063054" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
+      <feOffset dy="28"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".48"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="900" fill="url(#sky)"/>
+  <ellipse cx="710" cy="348" rx="590" ry="290" fill="url(#glow)"/>
+  <path d="M0 612 C215 565 336 700 544 640 C741 584 886 550 1077 612 C1230 663 1326 621 1440 588 L1440 900 L0 900 Z" fill="url(#floor)"/>
+  <g opacity=".32" fill="none" stroke="#f3fbff" stroke-linecap="round">
+    <path d="M93 656 C312 617 481 626 618 651" stroke-width="3"/>
+    <path d="M811 704 C1046 658 1222 666 1368 698" stroke-width="4"/>
+    <path d="M110 769 C330 735 530 733 722 764" stroke-width="2"/>
+  </g>
+  <g opacity=".9" fill="#eef9ff">
+    <circle cx="207" cy="240" r="4"/>
+    <circle cx="254" cy="176" r="2.8"/>
+    <circle cx="1140" cy="185" r="3.3"/>
+    <circle cx="1188" cy="289" r="2.4"/>
+    <circle cx="1040" cy="118" r="2.7"/>
+    <circle cx="384" cy="306" r="2.6"/>
+    <circle cx="1294" cy="411" r="2.2"/>
+  </g>
+  <g filter="url(#softShadow)">
+    <ellipse cx="725" cy="668" rx="455" ry="60" fill="#03101f" opacity=".52"/>
+    <path d="M285 536 C327 479 390 435 491 421 L583 333 C623 293 682 276 757 279 L903 286 C960 288 1002 312 1031 356 L1099 457 C1172 468 1219 490 1254 530 C1274 553 1280 586 1265 612 C1256 628 1236 638 1206 641 L260 641 C230 639 211 626 205 606 C199 581 221 555 285 536 Z" fill="url(#carBody)"/>
+    <path d="M500 425 L603 337 C632 313 682 300 747 302 L885 309 C932 311 962 330 984 366 L1036 451 C840 438 673 430 500 425 Z" fill="url(#glass)"/>
+    <path d="M620 338 C658 313 723 304 803 307 L785 430 L525 423 Z" fill="#0c2c4d" opacity=".68"/>
+    <path d="M812 310 L886 313 C927 315 952 332 970 363 L1018 444 L806 431 Z" fill="#12385d" opacity=".72"/>
+    <path d="M327 532 C475 506 790 493 1119 525" fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round" opacity=".62"/>
+    <path d="M424 582 C596 559 866 560 1064 586" fill="none" stroke="#526577" stroke-width="11" stroke-linecap="round" opacity=".38"/>
+    <path d="M245 602 C325 585 391 583 449 600 C427 625 395 638 352 638 L269 638 C238 637 229 622 245 602 Z" fill="#f5fbff"/>
+    <path d="M1106 596 C1160 581 1216 584 1249 606 C1250 626 1237 636 1210 638 L1122 638 C1086 637 1079 619 1106 596 Z" fill="#fff5df"/>
+    <g>
+      <circle cx="415" cy="636" r="74" fill="#07111f"/>
+      <circle cx="415" cy="636" r="48" fill="#cad6df"/>
+      <circle cx="415" cy="636" r="25" fill="#1b2d3f"/>
+      <circle cx="1036" cy="636" r="74" fill="#07111f"/>
+      <circle cx="1036" cy="636" r="48" fill="#cad6df"/>
+      <circle cx="1036" cy="636" r="25" fill="#1b2d3f"/>
+    </g>
+  </g>
+  <g opacity=".34" filter="url(#blur)">
+    <path d="M168 499 C306 459 405 461 552 497" fill="none" stroke="#c7f3ff" stroke-width="22" stroke-linecap="round"/>
+    <path d="M958 489 C1100 452 1214 460 1332 510" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
+  </g>
+</svg>
